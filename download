@@ -1,0 +1,10 @@
+build/
+*.o
+*.exe
+.vscode/
+.idea/
+__pycache__/
+# large downloaded corpora
+data/*.pdf
+!data/sample_corpus.pdf
+data/books/
